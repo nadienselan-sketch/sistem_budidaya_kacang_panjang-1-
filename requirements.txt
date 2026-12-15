@@ -1,0 +1,6 @@
+streamlit>=1.50.0
+pandas
+plotly
+networkx
+openpyxl
+kaleido==0.2.1
